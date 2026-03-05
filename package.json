@@ -93,7 +93,7 @@
     "mini-css-extract-plugin": "^2.9.0",
     "monaco-editor": "^0.48.0",
     "patch-package": "^8.0.0",
-    "postcss": "^8.4.38",
+    "postcss": "^8.5.7",
     "postcss-loader": "^8.1.0",
     "postcss-rem-to-pixel": "^4.1.2",
     "postinstall-postinstall": "^2.1.0",
